@@ -11,9 +11,9 @@
       "node"
     ],
     "typeRoots": [
+      "./node_modules/@types",
       "../pi/node_modules/@types"
     ],
-    "baseUrl": ".",
     "paths": {
       "@earendil-works/pi-coding-agent": [
         "../pi/packages/coding-agent/dist/index.d.ts"
