@@ -8,6 +8,9 @@ A Pi package that replaces the default startup header with an animated VM header
 - Spectral gradient palettes
 - Startup rule animation that grows from zero and then settles
 - Quiet startup mode for Pi's loaded-resource summary
+- ASCET COPILOT terminal title with an agent activity spinner
+- Real recent sessions in the startup panel
+- Rotating startup tips and feedback copy
 - Optional `ascet-spectrum-dark` theme
 
 ## Usage
@@ -38,6 +41,8 @@ extensions/
   index.ts
   AscetHeader.ts
   logo.ts
+  recentSessions.ts
+  tips.ts
 themes/
   ascet-spectrum-dark.json
 ```
